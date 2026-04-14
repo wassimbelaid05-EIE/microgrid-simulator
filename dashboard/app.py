@@ -59,7 +59,7 @@ with st.sidebar:
 - Load shed: **{kpis.get("total_loadshed_kw",0):.1f} kW**""")
 
 st.markdown("## ⚡ MicroGrid Simulator — Isolated Network (IEC 62898 / IEEE 1547)")
-st.caption(f"Tick #{st.session_state.tick} | Sim: {state.t_sim_s:.0f}s | {datetime.now().strftime(\'%H:%M:%S\')}")
+st.caption(f"Tick #{st.session_state.tick} | Sim: {state.t_sim_s:.0f}s | " + datetime.now().strftime("%H:%M:%S"))
 
 if state.islanding_detected:
     st.error("ISLANDING DETECTED — Grid disconnected!")
